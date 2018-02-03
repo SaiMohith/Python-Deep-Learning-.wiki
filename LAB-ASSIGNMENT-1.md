@@ -1,10 +1,20 @@
 Welcome to the Python LAB Assignment 1 wiki by Sai Mohith Reddy Chagamreddy 
 
-**Objective:** The main objective of this lab assignment is to get familiar with the basic topics in python
+**Objective:** The main objective of this lab assignment is to get familiar with the basic topics in python like functions, lists, tuples, loops etc.
 
-**Features:**
+**Features:** 
+
+The programs in the [Source](https://github.com/SaiMohith/Python-Deep-Learning-/tree/master/LabAssignment1/Source) offers the following features: 
+1. validate password [here](https://github.com/SaiMohith/Python-Deep-Learning-/blob/master/LabAssignment1/Source/Verify%20Password.py)
+2. get the middle, longest and sentence with reversed words [here](https://github.com/SaiMohith/Python-Deep-Learning-/blob/master/LabAssignment1/Source/Sentence.py)
+3. get the triplets which gives sum zero from the given input sequence [here](https://github.com/SaiMohith/Python-Deep-Learning-/blob/master/LabAssignment1/Source/triplets.py)
+4. get the students common and not common from the course lists [here](https://github.com/SaiMohith/Python-Deep-Learning-/blob/master/LabAssignment1/Source/students.py)
 
 **Configuration:**
+
+Python 3.6 interpreter
+
+JetBrains Pycharm Community Edition
 
 **Screenshots:**
 
@@ -175,4 +185,14 @@ The output of the student list for given lists of two courses will be:
 
 **Limitations:**
 
+This code is written in python version 3.6. Some of the functions used in these codes may not work when deployed in the python 2.x. 
+
 **References:**
+
+https://www.pythonlearn.com/html-008/cfbook005.html
+
+https://docs.python.org/3.3/tutorial/datastructures.html
+
+https://docs.python.org/3.3/tutorial/controlflow.html
+
+www.stackoverflow.com
