@@ -1,4 +1,5 @@
-Welcome to the Python LAB Assignment 1 wiki by Sai Mohith Reddy Chagamreddy 
+    Sai Mohith Reddy Chagamreddy
+    Class ID - 9 
 
 **Objective:** The main objective of this lab assignment is to get familiar with the basic topics in python like functions, lists, tuples, loops etc.
 
