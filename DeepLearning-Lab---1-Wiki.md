@@ -133,3 +133,8 @@ https://www.kdnuggets.com/2016/02/scikit-flow-easy-deep-learning-tensorflow-scik
 https://machinelearningmastery.com/why-one-hot-encode-data-in-machine-learning/
 
 https://github.com/niyamatalmass/Logistic-regression-using-iris-and-mnist-data-set/blob/master/mnist_logistic_regression.ipynb
+
+https://www.tensorflow.org/programmers_guide/summaries_and_tensorboard
+
+https://www.tensorflow.org/api_docs/python/tf/nn/softmax
+
