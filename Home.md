@@ -8,4 +8,4 @@ Welcome to the Python-Deep-Learning- wiki!
 
 [DeepLearning LAB - 1 Wiki ](https://github.com/SaiMohith/Python-Deep-Learning-/wiki/DeepLearning-Lab---1-Wiki)
 
-[DeepLearning LAB - 1 Wiki ](https://github.com/SaiMohith/Python-Deep-Learning-/wiki/DeepLearning-Lab---2-Wiki)
+[DeepLearning LAB - 2 Wiki ](https://github.com/SaiMohith/Python-Deep-Learning-/wiki/DeepLearning-Lab---2-Wiki)
