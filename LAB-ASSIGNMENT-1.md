@@ -1,4 +1,4 @@
-    Sai Mohith Reddy Chagamreddy
+    Mohith
     Class ID - 9 
 
 **Objective:** The main objective of this lab assignment is to get familiar with the basic topics in python like functions, lists, tuples, loops etc.
