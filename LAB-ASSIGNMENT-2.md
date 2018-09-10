@@ -1,4 +1,4 @@
-    Sai Mohith Reddy Chagamreddy
+    Mohith
     Class ID - 9 
 
 **Objective:** The main objective of this lab assignment is to learn Object Oriented Programming in Python. 
