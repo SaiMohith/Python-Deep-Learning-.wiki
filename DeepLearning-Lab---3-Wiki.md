@@ -1,5 +1,5 @@
     DEEP LEARNING LAB ASSIGNMENT – 3
-    Sai Mohith Reddy Chagamreddy
+    Mohith
     Class ID - 9 
 
 **Introduction:**
