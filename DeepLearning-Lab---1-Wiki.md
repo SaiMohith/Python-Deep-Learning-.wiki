@@ -1,4 +1,4 @@
-    Sai Mohith Reddy Chagamreddy
+    Mohith
     Class ID - 9 
 
 **Introduction:** The given task is to implement Logistic Regression using Tensorflow and display the graph on Tensorboard using Python. Firstly Logistic Regression is similar to the linear regression but we use logistic regression for categorical data. Logistic Regression will be best fit if the predictors are either Qualitative or Quantitative and response is Qualitative. Logistic regression produces linear boundaries similar to the linear regression. No assumption on the predictors is made by logistic regression. 
